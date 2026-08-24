@@ -21,10 +21,8 @@ body {
 header {
   height: 65px;
   padding: 20px;
-
   display: flex;
   justify-content: space-between;
-
   border-bottom: 1px solid #eee;
 }
 
@@ -64,7 +62,6 @@ header button {
   border: 1px solid #ddd;
   margin-bottom: 12px;
   display: flex;
-
   align-items: center;
   justify-content: space-between;
   padding: 10px;
@@ -109,37 +106,24 @@ header button {
 .add-task {
   height: 60px;
   width: 360px;
-
   display: flex;
   align-items: center;
-
   padding: 0 15px;
-
   border-top: 1px solid #eee;
-
   background: white;
 }
 
 .plus-icon {
   width: 20px;
   height: 20px;
-
   background: #304ffe;
-
   color: white;
-
   border-radius: 50%;
-
   display: flex;
-
   justify-content: center;
-
   align-items: center;
-
   font-size: 18px;
-
   font-weight: bold;
-
   margin-right: 7px;
 }
 
@@ -148,12 +132,10 @@ header button {
   border: none;
   outline: none;
   font-size: 18px;
-
   font-weight: 400;
 }
 
 .add-task input::placeholder {
   color: #304ffe;
-
   opacity: 0.8;
 }
