@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Todo App</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="todo-container">
+      <header>
+        <h3>TO DO</h3>
+        <button id="refresh">⟳</button>
+      </header>
+
+      <section class="clock">
+        <h1 id="time">4:16</h1>
+        <p id="date"></p>
+      </section>
+
+      <div class="counter">
+        <span id="taskCount"></span>
+      </div>
+
+      <div id="taskList"></div>
+
+      <template id="taskTemplate">
+        <div class="task">
+          <span class="task-text"></span>
+
+          <span class="delete"> 🗑 </span>
+        </div>
+      </template>
+
+      <div class="filters">
+        <button data-filter="all">All</button>
+
+        <button data-filter="completed">Completed</button>
+
+        <button data-filter="pending">Pending</button>
+      </div>
+
+      <div class="add-task">
+        <button class="plus-icon" id="addBtn">+</button>
+
+        <input id="taskInput" placeholder="to do name goes here..." />
+      </div>
+    </div>
+
+    <script src="js/model.js"></script>
+    <script src="js/view.js"></script>
+    <script src="js/controller.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f7fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.todo-container {
+  width: 360px;
+  background: white;
+  min-height: 550px;
+  box-shadow: 0 10px 30px #ddd;
+}
+
+header {
+  height: 65px;
+  padding: 20px;
+
+  display: flex;
+  justify-content: space-between;
+
+  border-bottom: 1px solid #eee;
+}
+
+header h3 {
+  color: #304ffe;
+  font-weight: 400;
+}
+
+header button {
+  border: none;
+  background: none;
+  color: #304ffe;
+  font-size: 25px;
+}
+
+.clock {
+  text-align: center;
+  margin: 35px;
+}
+
+.clock h1 {
+  font-size: 42px;
+  font-weight: 300;
+  color: #333;
+}
+
+.clock p {
+  color: #aaa;
+}
+
+#taskList {
+  padding: 0 15px;
+}
+
+.task {
+  height: 45px;
+  border: 1px solid #ddd;
+  margin-bottom: 12px;
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.task span {
+  cursor: pointer;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.check {
+  color: #00c853;
+}
+
+.delete {
+  color: red;
+  cursor: pointer;
+}
+
+.counter {
+  text-align: center;
+  color: #aaa;
+}
+
+.filters {
+  text-align: center;
+  margin: 15px;
+}
+
+.filters button {
+  border: none;
+  background: #304ffe;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.add-task {
+  height: 60px;
+  width: 360px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 15px;
+
+  border-top: 1px solid #eee;
+
+  background: white;
+}
+
+.plus-icon {
+  width: 20px;
+  height: 20px;
+
+  background: #304ffe;
+
+  color: white;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-size: 18px;
+
+  font-weight: bold;
+
+  margin-right: 7px;
+}
+
+.add-task input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 18px;
+
+  font-weight: 400;
+}
+
+.add-task input::placeholder {
+  color: #304ffe;
+
+  opacity: 0.8;
+}
